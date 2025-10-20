@@ -1,0 +1,16 @@
+# Der Digitale Garten / The Digital Garden
+#
+# Keine externen Dependencies erforderlich!
+# No external dependencies required!
+#
+# Dieses Projekt nutzt nur die Python Standard-Bibliothek:
+# This project uses only the Python standard library:
+# - math (für Mathematik / for mathematics)
+# - random (für Zufallsgenerierung / for random generation)
+# - time (für Animationen / for animations)
+# - sys (für System-Interaktionen / for system interactions)
+#
+# Minimum Python Version: 3.7+
+#
+# Einfach ausführen mit / Simply run with:
+# python3 garden.py
